@@ -1,0 +1,69 @@
+                            THIS IS FOR BACKEND CLASS
+
+CREATE A BACKEND FOLDER in your desktop.
+Launch your VS CODE EDITOR and open the folder, or drag in the folder into VS Code to open.
+create a JavaScript file. e.g," index.js" in your VS-Code file explorer.
+To have 'Package.JSON' file displayed or installed on your VS CODE file explorer, type 'npm init --y' on your Terminal, 
+click enter.
+When that is done, enter the Package.json file.
+
+NB: In this backend programming, you need internet connection. Packages installation requires internet connection. 
+            
+                 Inside Package.JSON file
+Change "name" to "backend". Go to "description", type the description of the project you're working on. 
+Then, go to "main" and also change it to the Js file in your file explorer; i.e "index.js".
+ Samples below;
+ {
+"name": "backend", 
+  "version": "1.0.0",
+  "description": "This is a node project.",
+  "main": "index.js",
+
+Go to Scripts under Debug, at the end of "test" line,
+ put comma ',' and click enter. In the next line, type "start": "node index.js" i.e linking your index.js 
+ file to Package.json file.
+ This is what you will use to run your Scripts at the Terminal. Whatever statement you have in your console.log(), 
+ will be displayed in your Terminal using 'npm run start or dev'.
+    Debug
+   "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+
+  Under this section, go to "author" and change it to your name. Go to "type" and also change it to "commonjs".
+  "keywords": [],
+  "author": "obinice",
+  "license": "ISC",
+  " type": "commonjs",
+
+To have modules installed in your dependencies, go to your Terminal, type 'npm install' then follow by the modules name.
+ E.g, 'npm install http', click enter to start installing. for shortcut type 'npm i http', click enter.
+    Like in the dependencies below, I have 4 modules installed.
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "http": "^0.0.1-security",
+    "nodemon": "^3.1.10"
+  }
+ }
+ 
+ 
+                      INSIDE INDEX.JS file
+This is the file that contain our server or this is the file where we create our server (API) that listen to a particular port and hostname.
+After creating our server, we run it our Terminal by typing 'npm run start' i.e (running scripts by default) 
+Or 'npm run dev' i.e (running server with nodemon).
+              TO CREATE A SERVER WITH EXPRESS.
+Go to your Terminal and type 'npm install express', to install express.js file in your dependencies.
+Require it in your index.js file. Below is a sample:
+
+const express = require('express');
+
+              creating Port and Hostname
+NB: when creating port, it must be in Uppercase. e.g,
+const PORT = 3000;
+NB: a port starts from 0 - 9999. you can choose any value from this range to be your port. 
+In the sample above, we choose 3000 as our port.
+
+const hostname = '127.0.0.1' 
+NB: you can also type (localhost) as your hostname. These are the two ways of declaring or creating a hostname.
